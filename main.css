@@ -24,7 +24,6 @@ body{
 }
 
 section{
-    min-height: 100vh;
     background-color: beige;
     font-family: monospace;
     border-radius: 15px;
@@ -34,21 +33,31 @@ section{
     
 }
 
+#welcome{
+ background-color: beige;
+    font-family: monospace;
+    border-radius: 15px;
+    font-size: larger;
+    margin: 25px;
+    padding: 30px;
+}
 
 #clubs {
     border: 3px solid chocolate;
     border-color: moccasin;
-    
+    min-height: 100vh;
 }
 
 #facilities{
     border: 3px solid chocolate;
     border-color: moccasin;
+    min-height: 100vh;
 }
 
 #classes{
     border: 3px solid chocolate;
-    border-color: moccasin;
+     border-color: moccasin;
+     min-height: 100vh;
 }
 
 .nav-links {
