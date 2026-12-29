@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Write feedback for Ongata Academy and send it to the school by text message.">
+    <title>Feedback | Ongata Academy</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">Ongata Academy</a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="about.html">About</a>
+            <a href="academics.html">Academics</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="feedback.html" aria-current="page">Feedback</a>
+            <a href="clubs.html">Clubs</a>
+            <a href="classes.html">Classes</a>
+        </nav>
+    </header>
+    <main>
+        <section class="detail-panel feedback-panel">
+            <p class="eyebrow">Your voice matters</p>
+            <h1>Share your feedback</h1>
+            <p class="detail-intro">Write your feedback and open your phone's messaging app to send it to +254 120 040 110.</p>
+            <form id="feedback-form" class="feedback-form">
+                <label for="feedback-name">Your name <span>(optional)</span></label>
+                <input id="feedback-name" name="name" type="text" autocomplete="name" maxlength="80">
+
+                <label for="feedback-message">Your feedback</label>
+                <textarea id="feedback-message" name="message" rows="7" maxlength="2000" required></textarea>
+
+                <button class="button" type="submit">Prepare text message</button>
+                <p id="feedback-status" class="feedback-status" role="status" aria-live="polite"></p>
+                <a id="feedback-sms" class="feedback-fallback" href="#" hidden>Open your messaging app</a>
+            </form>
+            <p class="verification-note">Your message is not stored or sent by this website. Your messaging app will open with the recipient and text filled in; review it and tap Send to deliver it.</p>
+            <div class="detail-actions"><a class="text-link" href="contact.html">View contact details</a><a class="text-link" href="index.html">Back to home</a></div>
+        </section>
+    </main>
+    <footer class="site-footer"><p>&copy; 2026 Ongata Academy.</p></footer>
+</body>
+</html>

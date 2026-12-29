@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated science laboratory</title>
+  <desc id="desc">A science workbench with a microscope, flasks, and colorful liquids.</desc>
+  <defs>
+    <linearGradient id="labwall" x2="0" y2="1"><stop stop-color="#e7f2ef"/><stop offset="1" stop-color="#fffaf0"/></linearGradient>
+    <linearGradient id="liquid" x2="0" y2="1"><stop stop-color="#7dc4ae"/><stop offset="1" stop-color="#358b81"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#labwall)"/>
+  <rect x="0" y="430" width="800" height="170" fill="#b88054"/>
+  <rect x="70" y="70" width="660" height="70" rx="15" fill="#375d56"/>
+  <g fill="#f8f2d9"><circle cx="112" cy="105" r="12"/><path d="M157 104h160M355 104h145M535 104h142" stroke="#f8f2d9" stroke-width="8" stroke-linecap="round"/></g>
+  <path d="M90 390h620v54H90z" fill="#e2b27a"/><path d="M120 444v116m560-116v116" stroke="#78513a" stroke-width="22"/>
+  <g stroke="#477f76" stroke-width="8">
+    <path d="M145 218h42v76l37 69q7 16-12 16h-97q-19 0-12-16l42-69z" fill="#fffdf8"/>
+    <path d="M134 331q43-18 86 0l17 32h-119z" fill="url(#liquid)" stroke="none"/>
+    <path d="M296 234h42v89l30 40q11 17-11 17h-80q-22 0-11-17l30-40z" fill="#fffdf8"/>
+    <path d="M283 337q33-12 68 0l17 26h-102z" fill="#e4a95c" stroke="none"/>
+    <path d="M550 206h40v80l43 82q9 17-12 17h-102q-21 0-12-17l43-82z" fill="#fffdf8"/>
+  </g>
+  <g transform="translate(390 230)">
+    <path d="M60 17l48 32-19 28-48-33z" fill="#5a7283"/><path d="M50 54l65 44-19 29-65-43z" fill="#526a7c"/>
+    <path d="M51 79l-42 63 31 21 41-64z" fill="#6c8691"/><path d="M17 141h135v18H17z" fill="#485e6b"/>
+    <path d="M98 127l-15 32h54l-14-32z" fill="#a2c6c0"/><circle cx="63" cy="95" r="9" fill="#e6bd67"/>
+  </g>
+  <path d="M105 180h170M520 175h150" stroke="#b2c9c1" stroke-width="7" stroke-linecap="round"/>
+</svg>
